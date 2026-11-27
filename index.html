@@ -6,9 +6,11 @@
   <meta name="theme-color" content="#102f49">
   <meta name="description" content="Portal educativo independente com trilhas de prevenção, acolhimento e rede de apoio em Americana.">
   <title>Alerta Cidadão | ACOLHER</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <meta property="og:title" content="Alerta Cidadão | ACOLHER">
+  <meta property="og:description" content="Informação que protege. Acolhimento que aproxima. Trilhas educativas e rede de apoio em Americana.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 4 41 10v11c0 11-7 19-17 23C14 40 7 32 7 21V10l17-6Z' fill='%23102f49' stroke='%23d0a653' stroke-width='3'/%3E%3Cpath d='M24 33s-8-4.6-8-10.2A4.4 4.4 0 0 1 24 20a4.4 4.4 0 0 1 8 2.8C32 28.4 24 33 24 33Z' fill='%23d0a653'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,7 +18,7 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#inicio" aria-label="Alerta Cidadão, página inicial">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 4 41 10v11c0 11-7 19-17 23C14 40 7 32 7 21V10l17-6Z"/><path d="M15 25c4-6 14-6 18 0M18 18h.01M30 18h.01"/></svg></span>
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 4 41 10v11c0 11-7 19-17 23C14 40 7 32 7 21V10l17-6Z"/><path class="heart" d="M24 33s-8-4.6-8-10.2A4.4 4.4 0 0 1 24 20a4.4 4.4 0 0 1 8 2.8C32 28.4 24 33 24 33Z"/></svg></span>
         <span><strong>ALERTA CIDADÃO</strong><small>ACOLHER</small></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span><span class="sr-only">Abrir menu</span></button>
@@ -24,8 +26,10 @@
         <a href="#inicio">Início</a><a href="#trilhas">Aprender para agir</a><a href="#acolher">ACOLHER</a><a href="#rede">Rede de apoio</a>
       </nav>
       <a class="header-action" href="#acolher">Preciso de ajuda</a>
+      <button class="quick-exit" type="button" data-exit title="Sai do site imediatamente e abre outra página">Sair rápido <span aria-hidden="true">✕</span></button>
     </div>
   </header>
+  <button class="quick-exit quick-exit-float" type="button" data-exit aria-label="Sair rápido do site">Sair rápido ✕</button>
   <div class="independent-note"><strong>Demonstração independente.</strong> Este portal não recebe denúncias, relatos pessoais ou documentos.</div>
 
   <main id="conteudo">
@@ -45,8 +49,8 @@
           <span class="card-kicker">ESCOLHA UM CAMINHO</span>
           <h2 id="start-title">Por onde você quer começar?</h2>
           <p>Encontre orientações de acordo com o que você precisa agora.</p>
-          <a href="#acolhimento" data-path="acolhimento"><span class="path-icon">♡</span><span><strong>Preciso de acolhimento</strong><small>Apoio emocional e serviços</small></span><b>→</b></a>
-          <a href="#mulher" data-path="mulher"><span class="path-icon">△</span><span><strong>Estou em situação de violência</strong><small>Proteção e segurança</small></span><b>→</b></a>
+          <a href="#trilhas" data-path="acolhimento"><span class="path-icon">♡</span><span><strong>Preciso de acolhimento</strong><small>Apoio emocional e serviços</small></span><b>→</b></a>
+          <a href="#trilhas" data-path="mulher"><span class="path-icon">△</span><span><strong>Estou em situação de violência</strong><small>Proteção e segurança</small></span><b>→</b></a>
           <a href="#acolher"><span class="path-icon">◎</span><span><strong>Quero ajudar alguém</strong><small>Escuta e orientação respeitosa</small></span><b>→</b></a>
           <a href="#rede"><span class="path-icon">⌖</span><span><strong>Quero encontrar a rede</strong><small>Serviços em Americana</small></span><b>→</b></a>
         </aside>
@@ -55,7 +59,7 @@
     </section>
 
     <section class="emergency-bar" aria-label="Canais de emergência">
-      <div><strong>Em situação de emergência</strong><a href="tel:190"><b>190</b> Polícia</a><a href="tel:180"><b>180</b> Central da Mulher</a><a href="tel:192"><b>192</b> SAMU</a><a href="tel:188"><b>188</b> CVV</a></div>
+      <div><strong>Em situação de emergência</strong><a href="tel:190"><b>190</b> Polícia</a><a href="tel:180"><b>180</b> Central da Mulher</a><a href="tel:192"><b>192</b> SAMU</a><a href="tel:188"><b>188</b> CVV</a><a href="tel:100"><b>100</b> Direitos Humanos</a></div>
     </section>
 
     <section class="content-section trails-section" id="trilhas">
@@ -80,6 +84,7 @@
         <article><span>03</span><h3>Quero ajudar uma vítima</h3><p>Escute sem julgar, respeite as decisões da pessoa e ajude a localizar atendimento especializado.</p></article>
         <article><span>04</span><h3>Quero encontrar a rede</h3><p>Consulte os serviços de saúde, assistência social, proteção de direitos e apoio jurídico.</p></article>
       </div>
+      <div class="safety-tip"><strong>Navegação segura:</strong> se alguém controla seu celular, use uma aba anônima e apague o histórico depois. O botão <b>Sair rápido</b> fecha esta página na hora.</div>
       <div class="acolher-warning">O portal oferece orientação educativa. Não realiza terapia, atendimento policial, triagem clínica ou encaminhamento automático.</div>
     </section>
 
@@ -100,7 +105,7 @@
   </main>
 
   <footer class="site-footer">
-    <div><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 4 41 10v11c0 11-7 19-17 23C14 40 7 32 7 21V10l17-6Z"/></svg></span><span><strong>ALERTA CIDADÃO</strong><small>ACOLHER</small></span></a><p>Informação que protege. Acolhimento que aproxima.</p></div>
+    <div><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 4 41 10v11c0 11-7 19-17 23C14 40 7 32 7 21V10l17-6Z"/><path class="heart" d="M24 33s-8-4.6-8-10.2A4.4 4.4 0 0 1 24 20a4.4 4.4 0 0 1 8 2.8C32 28.4 24 33 24 33Z"/></svg></span><span><strong>ALERTA CIDADÃO</strong><small>ACOLHER</small></span></a><p>Informação que protege. Acolhimento que aproxima.</p></div>
     <div class="footer-links"><a href="#trilhas">Trilhas educativas</a><a href="#acolher">ACOLHER</a><a href="#rede">Rede de apoio</a><a href="#sobre">Sobre o projeto</a></div>
     <p class="footer-note">Protótipo educativo independente. Sem vínculo institucional oficial declarado.</p>
   </footer>
